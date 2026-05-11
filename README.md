@@ -345,7 +345,9 @@ The clustering of high-CPM peaks at the 3′ terminus of the genome, with a domi
 
 If you use this pipeline, please cite:
 
-> [Your citation here — manuscript in preparation]
+>If you use this pipeline, please cite this repository:
+> Osundahunsi B (2026). xRNA-detector: potyvirus xRNA degradome pipeline.
+> https://github.com/BOsun-ENPL/xRNA-detector 
 
 Dependency citations:
 - Langmead B & Salzberg SL (2012). Fast gapped-read alignment with Bowtie 2. *Nature Methods* 9:357–359
@@ -358,3 +360,7 @@ Dependency citations:
 ## License
 
 MIT License — see `LICENSE` for details.
+
+:wq
+:x
+
